@@ -30,6 +30,22 @@ An end-to-end data analytics project focused on understanding consumer purchasin
 | Purchase Prediction MAE | 3.5979 |
 | MAE Reduction vs. Baseline | 41.84% |
 
+## Analytical Visualizations
+
+### Customer Purchasing Behavior
+![Product Spending](visualizations/02-product-spending.png)
+
+### Campaign Acceptance
+![Campaign Acceptance](visualizations/04-campaign-acceptance.png)
+
+### Customer Segmentation
+![Silhouette Analysis](visualizations/08-silhouette-analysis.png)
+
+### Classification Model Performance
+![Validation ROC Curve](visualizations/09-validation-roc-curve.png)
+
+[View all project visualizations](visualizations/)
+
 ## Business Recommendations
 - Develop personalized promotions for different customer segments.
 - Prioritize likely campaign responders to improve targeting efficiency.
