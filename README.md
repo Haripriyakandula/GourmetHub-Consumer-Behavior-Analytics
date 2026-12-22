@@ -52,6 +52,30 @@ An end-to-end data analytics project focused on understanding consumer purchasin
 - Test relevant offers to re-engage customers with lower purchasing activity.
 - Validate proposed marketing strategies through controlled pilot campaigns.
 
+## How to Run the Project
+
+### Requirements
+- R and RStudio
+- Consumer_Data.csv (authorized copy)
+
+### R Packages
+- cluster
+- brglm2
+- car
+- pROC
+- MASS
+
+### Execution Steps
+1. Download or clone the repository.
+2. Place Consumer_Data.csv in the project directory.
+3. Set the working directory in RStudio.
+4. Open the GourmetHub R script.
+5. Run the complete script using Source.
+
+The script installs missing required packages and performs
+data preparation, exploratory analysis, model development,
+validation, testing, and sensitivity analysis.
+
 ## Project Limitations
 The customer segments overlap, and predictive performance on historical data does not guarantee future campaign results. Further business testing is recommended.
 
